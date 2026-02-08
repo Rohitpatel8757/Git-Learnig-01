@@ -8,3 +8,5 @@ const footer ="footer added in our website";
 console.log(footer);
 
 console.log("Latest Update");
+// I am fixing some bugs
+console.log("Bugs fixed");
